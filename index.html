@@ -5,13 +5,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Morremluche™ | Tienda Oficial</title>
 
-<!-- META TAGS PARA DISCORD / WHATSAPP -->
 <meta property="og:title" content="Morremluche™ | Tienda Oficial">
 <meta property="og:description" content="El peluche legendario forjado en las entrañas de la tierra. ¡Adquiere el tuyo antes de que se agote!">
 <meta property="og:image" content="banner.jpg">
 <meta property="og:type" content="website">
 
-<!-- FAVICON (Emoji de volcán/fuego) -->
 <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🌋</text></svg>">
 
 <style>
@@ -43,7 +41,6 @@
     transition: background 0.3s, color 0.3s;
   }
 
-  /* NAVBAR FIJA */
   .navbar {
     position: fixed; top: 0; left: 0; width: 100%; z-index: 100;
     background: rgba(17, 17, 17, 0.92); backdrop-filter: blur(8px);
@@ -58,7 +55,6 @@
     border-radius: 6px; cursor: pointer; font-weight: bold; margin-left: 15px;
   }
 
-  /* BANNER */
   .banner {
     background: #d63a28 url('banner.jpg') no-repeat right center;
     background-size: cover;
@@ -79,10 +75,8 @@
     font-size: 0.85rem; margin-top: 12px; border: 1px solid #ffcc00;
   }
 
-  /* CONTENEDOR PRINCIPAL */
-  .container { max-width: 1100px; margin: -40px auto 40px; padding: 0 20px; position: relative; z-index: 2; }
+  .container { max-width: 1200px; margin: -40px auto 40px; padding: 0 20px; position: relative; z-index: 2; }
 
-  /* ALERTA STOCK */
   .stock-alert {
     background: #111; color: #ffcc00; text-align: center;
     padding: 10px; border-radius: 8px; font-weight: bold;
@@ -95,11 +89,10 @@
     100% { opacity: 1; }
   }
 
-  /* CUADRO BLANCO DE PRODUCTOS */
   .productos-box {
     background: var(--card-bg); border-radius: 14px; padding: 30px;
     box-shadow: 0 10px 30px rgba(0,0,0,0.15);
-    display: grid; grid-template-columns: 1fr 1fr; gap: 30px;
+    display: grid; grid-template-columns: repeat(3, 1fr); gap: 25px;
   }
   .producto {
     text-align: center; padding: 20px; border: 1px solid var(--border);
@@ -116,17 +109,16 @@
     75% { transform: translate(1px, 1px) rotate(0.2deg); }
     100% { transform: translate(0, 0) rotate(0deg); }
   }
-  .producto img { max-width: 100%; height: 220px; object-fit: contain; margin-bottom: 15px; }
-  .producto h2 { font-size: 1.4rem; color: var(--primary); margin-bottom: 5px; }
+  .producto img { max-width: 100%; height: 200px; object-fit: contain; margin-bottom: 15px; }
+  .producto h2 { font-size: 1.3rem; color: var(--primary); margin-bottom: 5px; }
   .producto .precio { font-weight: bold; color: var(--text); margin-bottom: 10px; }
   .btn {
-    display: inline-block; padding: 12px 24px; background: var(--primary);
+    display: inline-block; padding: 12px 20px; background: var(--primary);
     color: white; text-decoration: none; border-radius: 8px;
     font-weight: bold; transition: background 0.2s; margin-top: 10px;
   }
   .btn:hover { background: var(--primary-dark); }
 
-  /* SECCIONES GENERALES */
   .info-section {
     background: var(--card-bg); border-radius: 14px; padding: 35px;
     margin-top: 30px; box-shadow: 0 5px 15px rgba(0,0,0,0.05);
@@ -136,7 +128,6 @@
     border-bottom: 2px solid var(--border); padding-bottom: 10px;
   }
 
-  /* ESPECIFICACIONES */
   .specs-grid {
     display: grid; grid-template-columns: 1fr 1fr; gap: 15px; margin-top: 20px;
   }
@@ -146,18 +137,12 @@
   }
   .spec-item strong { color: var(--text); display: block; margin-bottom: 3px; }
 
-  /* TABLA COMPARATIVA */
   .tabla-wrapper { overflow-x: auto; margin-top: 15px; }
-  table {
-    width: 100%; border-collapse: collapse; background: var(--card-bg);
-  }
-  th, td {
-    padding: 12px 15px; border-bottom: 1px solid var(--border); text-align: left;
-  }
+  table { width: 100%; border-collapse: collapse; background: var(--card-bg); }
+  th, td { padding: 12px 15px; border-bottom: 1px solid var(--border); text-align: left; }
   th { background: var(--primary); color: white; }
   tr:hover td { background: var(--sub-bg); }
 
-  /* TESTIMONIOS */
   .testimonios-grid {
     display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
     gap: 20px; margin-top: 20px;
@@ -169,7 +154,6 @@
   .estrellas { color: #ffcc00; font-size: 1.1rem; margin-bottom: 8px; }
   .autor { margin-top: 10px; font-weight: bold; color: var(--primary); font-size: 0.9rem; }
 
-  /* FAQ ACORDEÓN */
   details {
     background: var(--sub-bg); padding: 15px 20px; border-radius: 8px;
     margin-top: 10px; border: 1px solid var(--border); cursor: pointer;
@@ -177,13 +161,8 @@
   summary { font-weight: bold; color: var(--primary); }
   details p { margin-top: 10px; }
 
-  /* FOOTER */
-  footer {
-    text-align: center; padding: 30px; color: #777; font-size: 0.85rem;
-    margin-top: 40px;
-  }
+  footer { text-align: center; padding: 30px; color: #777; font-size: 0.85rem; margin-top: 40px; }
 
-  /* EASTER EGG OVERLAY */
   #easterEgg {
     position: fixed; inset: 0; background: rgba(0,0,0,0.85);
     display: none; align-items: center; justify-content: center;
@@ -191,8 +170,11 @@
     padding: 20px; font-weight: 900; text-shadow: 0 0 20px #ff3b30;
   }
 
+  @media (max-width: 900px) {
+    .productos-box { grid-template-columns: 1fr; }
+  }
   @media (max-width: 768px) {
-    .productos-box, .specs-grid { grid-template-columns: 1fr; }
+    .specs-grid { grid-template-columns: 1fr; }
     .banner-texto { max-width: 100%; }
     .banner h1 { font-size: 2.2rem; }
     .navbar nav a { display: none; }
@@ -201,7 +183,6 @@
 </head>
 <body>
 
-  <!-- NAVBAR -->
   <div class="navbar">
     <div class="logo" id="logoSecreto">MORREMLUCHE™</div>
     <nav>
@@ -213,7 +194,6 @@
     </nav>
   </div>
 
-  <!-- BANNER -->
   <header class="banner">
     <div class="banner-texto">
       <h1>MORREMLUCHE™</h1>
@@ -223,10 +203,8 @@
   </header>
 
   <main class="container">
-    <!-- Alerta de stock -->
     <div class="stock-alert">⚠️ ALERTA: Quedan pocas unidades de Morremluche en el mercado global ⚠️</div>
 
-    <!-- Cuadro blanco de selección de productos -->
     <section class="productos-box" id="productos">
       <div class="producto">
         <img src="morremluche-chico.jpg" alt="Morremluche Chiquito">
@@ -242,9 +220,15 @@
         <p>Tamaño sentado. Mayor imponencia, mayor volumen, misma furia.</p>
         <a class="btn" href="https://www.amazon.es/Pokemon-Centro-Sitting-Groudon-Generación/dp/B08TJNN2S5" target="_blank">Comprar en Amazon</a>
       </div>
+      <div class="producto">
+        <img src="morremluche-primigenio.jpg" alt="Morremluche Primigenio">
+        <h2>Morremluche Primigenio</h2>
+        <p class="precio">Búsqueda en eBay (edición legendaria)</p>
+        <p>Estado primal. Furia desbordada. Solo para coleccionistas que no temen al fin del mundo.</p>
+        <a class="btn" href="https://www.ebay.com/shop/primal-groudon-plush?_nkw=primal+groudon+plush" target="_blank">Comprar en eBay</a>
+      </div>
     </section>
 
-    <!-- Historia y especificaciones -->
     <section class="info-section">
       <h2>La Leyenda del Morremluche</h2>
       <p>
@@ -252,7 +236,10 @@
         El morremluche posee capacidades dignas de un peluche en honor a Morrem, el amigo legendario que siempre usó a Groudon como foto de perfil.
       </p>
       <p>
-        Cada unidad es inspeccionada por un comité de expertos que asegura que el nivel de ternura y la mirada de furia contenida sean los adecuados para dominar la superficie terrestre.
+        Cada unidad es inspeccionada por un comité de expertos que asegura que el nivel de ternura y la mirada de furia contenida sean los adecuados para dominar la superficie terrestre. La versión Primigenia, además, ha sido bendecida por el Orbe Rojo.
+      </p>
+      <p>
+        <strong>Certificación Oficial Migajera:</strong> Cada Morremluche viene con un sello que confirma su condición de migajero emocional hereditario en honor a Morrem: se conforma con mensajes esporádicos, promesas vagas y gestos mínimos. Si no aguanta desaires en las primeras 24 horas, devuélvelo (aunque no debería pasar).
       </p>
 
       <h2>Especificaciones Técnicas</h2>
@@ -262,13 +249,14 @@
         <div class="spec-item"><strong>Origen del color rojo:</strong> Extraído de la lava del volcán de Hoenn.</div>
         <div class="spec-item"><strong>Resistencia al agua:</strong> Impermeable nivel "lluvia ligera"; no recomendado sumergir en lava.</div>
         <div class="spec-item"><strong>Resistencia al viento:</strong> Certificado para sobrevivir a terremotos de categoría 8.</div>
-        <div class="spec-item"><strong>Debilidad a las migajas:</strong> Alta. Se recomienda no comer galletas cerca del Morremluche.</div>
+        <div class="spec-item"><strong>Debilidad a las migajas (breadcrumbs):</strong> CRÍTICA. El Morremluche es 100% migajero emocional por herencia de Morrem. Se conforma con un "hola" cada tres semanas, un visto bueno o una promesa de "vernos pronto". Acepta desaires, omisiones y momentos hostiles con tal de recibir aunque sea una migaja de atención.</div>
+        <div class="spec-item"><strong>Radio de atracción migajera:</strong> 5 metros. Si alguien cercano deja caer un mensaje ambiguo, el Morremluche lo capta y se ilusiona.</div>
         <div class="spec-item"><strong>Protección UV:</strong> El rojo absorbe el 99% de la radiación solar y la convierte en furia.</div>
-        <div class="spec-item"><strong>Compatibilidad:</strong> Eficaz contra Kyogre, débiles ante abrazos fuertes.</div>
+        <div class="spec-item"><strong>Compatibilidad:</strong> Eficaz contra Kyogre, débiles ante abrazos fuertes y ante un simple "te extraño" sin compromiso.</div>
+        <div class="spec-item"><strong>Modo Primigenio:</strong> Aumenta la furia un 300% y su nivel de migajero emocional se vuelve cósmico: puede esperar décadas por un mensaje. Requiere Orbe Rojo (no incluido).</div>
       </div>
     </section>
 
-    <!-- Tabla comparativa -->
     <section class="info-section" id="comparativa">
       <h2>Comparativa de Modelos</h2>
       <div class="tabla-wrapper">
@@ -276,22 +264,23 @@
           <thead>
             <tr>
               <th>Característica</th>
-              <th>Morremluche Chiquito</th>
-              <th>Morremluche Adulto</th>
+              <th>Chiquito</th>
+              <th>Adulto</th>
+              <th>Primigenio</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td>Poder sísmico</td><td>3.5 grados Richter</td><td>8.2 grados Richter</td></tr>
-            <tr><td>Portabilidad</td><td>Bolsillo / Mochila</td><td>Requiere sofá propio</td></tr>
-            <tr><td>Nivel de furia</td><td>Contenida (digna)</td><td>Manifiesta</td></tr>
-            <tr><td>Resistencia a migajas</td><td>85%</td><td>99.9%</td></tr>
-            <tr><td>Invocación de verano</td><td>Tardes de domingo</td><td>Sequía regional</td></tr>
+            <tr><td>Poder sísmico</td><td>3.5 Richter</td><td>8.2 Richter</td><td>∞ (colapso continental)</td></tr>
+            <tr><td>Portabilidad</td><td>Bolsillo / Mochila</td><td>Sofá propio</td><td>Solo transportable en avión de carga</td></tr>
+            <tr><td>Nivel de furia</td><td>Contenida</td><td>Manifiesta</td><td>Desbordada</td></tr>
+            <tr><td>Resistencia a migajas (emocionales)</td><td>0% (es migajero)</td><td>0% (sigue siendo migajero)</td><td>-50% (devora migajas emocionales antes de que caigan)</td></tr>
+            <tr><td>Atracción migajera</td><td>Alta</td><td>Muy alta</td><td>Campo gravitatorio migajero</td></tr>
+            <tr><td>Invocación de verano</td><td>Tardes de domingo</td><td>Sequía regional</td><td>Era de magma global</td></tr>
           </tbody>
         </table>
       </div>
     </section>
 
-    <!-- Testimonios -->
     <section class="info-section" id="testimonios">
       <h2>Testimonios de Clientes</h2>
       <div class="testimonios-grid">
@@ -307,18 +296,22 @@
         </div>
         <div class="testimonio">
           <div class="estrellas">★★★★★</div>
-          <p>"No sé qué es, pero cuando lo miro fijamente siento que la Tierra tiembla. Lo recomiendo."</p>
+          <p>"Compré el Primigenio y ahora mi casa tiene una grieta tectónica en el pasillo. También desaparecieron todas las migas emocionales de mi vida. Vale la pena."</p>
           <div class="autor">— Geólogo Retirado</div>
+        </div>
+        <div class="testimonio">
+          <div class="estrellas">★★★★★</div>
+          <p>"Le escribí 'hola' al Morremluche chiquito después de tres semanas y se puso feliz. Es el mejor migajero emocional del mundo."</p>
+          <div class="autor">— Migajero Anónimo</div>
         </div>
       </div>
     </section>
 
-    <!-- FAQ -->
     <section class="info-section" id="faq">
       <h2>Preguntas Frecuentes (FAQ)</h2>
       <details>
         <summary>¿El Morremluche adulto requiere alimentación?</summary>
-        <p>No, se alimenta de vibraciones sísmicas y cumplidos.</p>
+        <p>No, se alimenta de vibraciones sísmicas, cumplidos y migajas emocionales (un "quizás" a tiempo le basta).</p>
       </details>
       <details>
         <summary>¿Es apto para lavadora?</summary>
@@ -326,11 +319,11 @@
       </details>
       <details>
         <summary>¿Puede invocar verano?</summary>
-        <p>El Morremluche adulto sí; el chiquito solo invoca tardes de domingo.</p>
+        <p>El Morremluche adulto sí; el chiquito solo invoca tardes de domingo; el Primigenio invoca sequías de escala planetaria.</p>
       </details>
       <details>
         <summary>¿De verdad es a prueba de migajas?</summary>
-        <p>Certificación oficial: repele un 85% de migas de galleta y un 100% de migas de bollo.</p>
+        <p>No, es todo lo contrario: es MIGAJERO EMOCIONAL. El Morremluche atrae migajas emocionales de forma magnética. Si alguien cercano le da esperanzas vagas, el Morremluche las reclamará y se conformará con eso. El Primigenio puede esperar décadas por un mensaje ambiguo sin perder la fe.</p>
       </details>
     </section>
   </main>
@@ -339,13 +332,11 @@
     Morremluche Store &copy; 2025 — Todos los derechos reservados.
   </footer>
 
-  <!-- EASTER EGG OVERLAY -->
   <div id="easterEgg">
     🌋 HAS DESPERTADO A MORREM 🌋<br><span style="font-size:1.2rem;">El continente tiembla. El Morremluche ha sido invocado.</span>
   </div>
 
   <script>
-    // EASTER EGG: 5 clics en el logo del navbar o en el título del banner
     let clics = 0;
     const triggerElements = [document.getElementById('logoSecreto'), document.querySelector('.banner h1')];
 
