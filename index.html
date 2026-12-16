@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Morremluche™ | Tienda Oficial</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', Roboto, sans-serif;
+    background: #f4f4f4;
+    color: #222;
+    line-height: 1.6;
+  }
+  /* BANNER */
+  .banner {
+    background: #d63a28 url('banner.jpg') no-repeat right center;
+    background-size: cover;
+    min-height: 380px;
+    display: flex;
+    align-items: center;
+    padding: 40px;
+    color: white;
+    text-shadow: 2px 2px 6px rgba(0,0,0,0.6);
+  }
+  .banner-texto { max-width: 55%; }
+  .banner h1 { font-size: 3rem; letter-spacing: 2px; margin-bottom: 10px; }
+  .banner p { font-size: 1.2rem; opacity: 0.95; }
+  .badge {
+    display: inline-block; background: #111; color: #ffcc00;
+    padding: 5px 12px; border-radius: 4px; font-weight: bold;
+    font-size: 0.85rem; margin-top: 10px;
+  }
+  /* CONTENEDOR PRINCIPAL */
+  .container { max-width: 1100px; margin: -40px auto 40px; padding: 0 20px; position: relative; z-index: 2; }
+  /* CUADRO BLANCO DE PRODUCTOS */
+  .productos-box {
+    background: white; border-radius: 14px; padding: 30px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+    display: grid; grid-template-columns: 1fr 1fr; gap: 30px;
+  }
+  .producto {
+    text-align: center; padding: 20px; border: 1px solid #eee;
+    border-radius: 10px; transition: transform 0.2s;
+  }
+  .producto:hover { transform: translateY(-5px); box-shadow: 0 8px 20px rgba(0,0,0,0.08); }
+  .producto img { max-width: 100%; height: 220px; object-fit: contain; margin-bottom: 15px; }
+  .producto h2 { font-size: 1.4rem; color: #d63a28; margin-bottom: 5px; }
+  .producto .precio { font-weight: bold; color: #111; margin-bottom: 15px; }
+  .btn {
+    display: inline-block; padding: 12px 24px; background: #d63a28;
+    color: white; text-decoration: none; border-radius: 8px;
+    font-weight: bold; transition: background 0.2s;
+  }
+  .btn:hover { background: #a82a1c; }
+  /* SECCIÓN HISTORIA / ESPECIFICACIONES */
+  .info-section {
+    background: white; border-radius: 14px; padding: 35px;
+    margin-top: 30px; box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+  }
+  .info-section h2 { color: #d63a28; margin-bottom: 15px; border-bottom: 2px solid #eee; padding-bottom: 10px; }
+  .info-section p { margin-bottom: 15px; }
+  .specs-grid {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 15px; margin-top: 20px;
+  }
+  .spec-item {
+    background: #fafafa; border-left: 4px solid #d63a28;
+    padding: 12px 15px; border-radius: 6px; font-size: 0.95rem;
+  }
+  .spec-item strong { color: #111; display: block; margin-bottom: 3px; }
+  footer { text-align: center; padding: 30px; color: #777; font-size: 0.85rem; }
+  @media (max-width: 768px) {
+    .productos-box, .specs-grid { grid-template-columns: 1fr; }
+    .banner-texto { max-width: 100%; }
+    .banner h1 { font-size: 2.2rem; }
+  }
+</style>
+</head>
+<body>
+
+  <header class="banner">
+    <div class="banner-texto">
+      <h1>MORREMLUCHE™</h1>
+      <p>El peluche legendario forjado en las entrañas de la tierra.</p>
+      <span class="badge">EDICIÓN LIMITADA · ENVÍO DESDE eBay / Amazon</span>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Cuadro blanco de selección de productos -->
+    <section class="productos-box">
+      <div class="producto">
+        <img src="morremluche-chico.jpg" alt="Morremluche Chiquito">
+        <h2>Morremluche Chiquito</h2>
+        <p class="precio">Precio según eBay (varía con el mercado)</p>
+        <p>Tamaño compacto. Ideal para escritorio, mochila o rituales de invocación.</p>
+        <br>
+        <a class="btn" href="https://www.ebay.com/itm/126841279291" target="_blank">Comprar en eBay</a>
+      </div>
+      <div class="producto">
+        <img src="morremluche-adulto.jpg" alt="Morremluche Adulto">
+        <h2>Morremluche Adulto</h2>
+        <p class="precio">Precio según Amazon (varía con el mercado)</p>
+        <p>Tamaño sentado. Mayor imponencia, mayor volumen, misma furia.</p>
+        <br>
+        <a class="btn" href="https://www.amazon.es/Pokemon-Centro-Sitting-Groudon-Generación/dp/B08TJNN2S5" target="_blank">Comprar en Amazon</a>
+      </div>
+    </section>
+
+    <!-- Historia épica -->
+    <section class="info-section">
+      <h2>La Leyenda del Morremluche</h2>
+      <p>
+        <strong>Morremluche, nuestros mejores fabricantes han trabajado día y noche para lograr su fabricación.</strong>
+        El morremluche posee capacidades dignas de un peluche en honor a Morrem, el amigo legendario que siempre usó a Groudon como foto de perfil.
+      </p>
+      <p>
+        Cada unidad es inspeccionada por un comité de expertos que asegura que el nivel de ternura y la mirada de furia contenida sean los adecuados para dominar la superficie terrestre.
+      </p>
+
+      <h2>Especificaciones Técnicas (No verificadas por Nintendo)</h2>
+      <div class="specs-grid">
+        <div class="spec-item"><strong>Material exterior:</strong> 100% poliéster de magma solidificado.</div>
+        <div class="spec-item"><strong>Relleno:</strong> Algodón sísmico de alta densidad.</div>
+        <div class="spec-item"><strong>Origen del color rojo:</strong> Extraído de la lava del volcán de Hoenn.</div>
+        <div class="spec-item"><strong>Resistencia al agua:</strong> Impermeable nivel "lluvia ligera"; no recomendado sumergir en lava.</div>
+        <div class="spec-item"><strong>Resistencia al viento:</strong> Certificado para sobrevivir a terremotos de categoría 8.</div>
+        <div class="spec-item"><strong>Debilidad a las migajas:</strong> Alta. Se recomienda no comer galletas cerca del Morremluche.</div>
+        <div class="spec-item"><strong>Protección UV:</strong> El rojo absorbe el 99% de la radiación solar y la convierte en furia.</div>
+        <div class="spec-item"><strong>Compatibilidad:</strong> Eficaz contra Kyogre, débiles ante abrazos fuertes.</div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    Morremluche Store &copy; 2026 — Proyecto de fans. Pokémon y Groudon son propiedad de Nintendo / Game Freak.
+  </footer>
+
+</body>
+</html>
